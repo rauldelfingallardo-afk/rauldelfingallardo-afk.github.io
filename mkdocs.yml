@@ -1,0 +1,10 @@
+site_name: Portafolio | Raúl Delfín Gallardo
+theme:
+  name: material
+  palette:
+    primary: indigo
+    accent: blue
+markdown_extensions:
+  - attr_list
+  - md_in_html
+
